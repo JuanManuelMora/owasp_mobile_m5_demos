@@ -1,0 +1,18 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Archivos generados por los demos (artefactos)
+**/session_token.txt
+**/session_token.enc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
